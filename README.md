@@ -13,10 +13,6 @@
 ### Projects
 
 <p align="center">
-  <a href="https://github.com/zakijss/Vantage"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="card-vantage-dark.svg">
-    <img alt="Vantage: ops console for a home server, with a globe of public feeds" src="card-vantage-light.svg">
-  </picture></a>
   <a href="https://github.com/zakijss/Silsila"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="card-silsila-dark.svg">
     <img alt="Silsila: raw DNA files explored in a browser tab, never uploaded" src="card-silsila-light.svg">
