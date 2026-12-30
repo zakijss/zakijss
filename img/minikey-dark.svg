@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniKey: 2FA codes">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9198a1; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#151b23" stroke="#3d444d"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAABjUlEQVR42u3bMW7CMBTG8RwDqeoFmDuhzr1GJQbO0Jm5CytTx6onYOqAWLhEpx6g6sQWJCQkeLJxHD/87OT/Sd+ARCLzk2zFIWkaQggh5DIPj7PWVWSA6gfT/n84O3o4oDoCSZD9euqsDw6osUNJIAniW8zl9wcPBlRPIMci/eJqaNEfDBhQSlAOnNTzADVIKC2grpcX1U5BoPShijgvUEABNS4orcU3tKXxbX20ClTpUDe2ME6Y7+3BtNnggFKagnIqyoG+r35M64MDyhoqNBXPnyXQfLExrRxHtssQoBL/rvIBTZ6fTCvHZTYFgYoEqwXKfAoCpQT11n6d2vVz6nFAAQUUUEABBRRQXHByZQ4UUEDpQ/luxeauHA9QtUNZ3RIOjQOoWqH6/tDP3/aqscdXN/WAuhPUGeZ183fVWDCggLoNNVvuTgUKqLTFPBYIqNqhSt3KRAABVQVUaCuRq3JKmj+mDZTS40BWD5J1eAETqKKhLuJ8VTZ3G88rvE1BASoFzrDVBChCCCF2OQLd10J/squPNQAAAABJRU5ErkJggg==" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniKey</text>
+<text class="d" x="82" y="129">2FA codes</text>
+</svg>

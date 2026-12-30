@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniRadar: Devices on your Wi-Fi">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#f6f8fa" stroke="#d1d9e0"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAABzUlEQVR42u3cPU4DMRCG4dwD0SNR0HMASg5BJM7AIWhocwROkCoFB6EnZap0QVrhAisTe+wZ27t5R5puZe0+0ud4f5zViqIoiqIoql/d3D6eLBuoa4OKL2z3dTTtxcABlQkUX9j7x/fUL6/bqg7jSHBAzR1KipgEc3f/XNVhfAlu2EgCVRgxaxgt3HCRBEoJFEfMGyYX7u30OXU3MKAKobRAD5t1VafGD0Dh+DNQT38NVFcoK6DaaEnjxEBxFJtFECinyVsbmVIwCSiGkhamQPWGSgGFEw/ttQxIAaUWpuaTO1BOkfOGkoBSYG4RBMopcqWTdu4CMzdquWBmEQRqEKjSW5LacYFaGlQpEFBA6Y772R/+tfbnHyigLkN5RRuoa53MgQLKZ8FpPS5Q3BTbRhSoUaDiB17er6Vyb3Fyb5qlB5BAtYKqffHpDaZ95JwROaC6QGkj6PWyIXfSd48cUI0jaA2ljbR75IBy+sh1lA/JugMB1Whyb/2xa7PJGyjnyb00krUw0oaA5pEDynnTkDVcanvbmU1DfYGAKq/pRKRISnDalra3XYAZBggoj0jWbpWdU8SAahFJwz+ImFfEgHKGM+zFFlAURVFU+/oFzWdlGo26RF8AAAAASUVORK5CYII=" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniRadar</text>
+<text class="d" x="82" y="129">Devices on your Wi-Fi</text>
+</svg>

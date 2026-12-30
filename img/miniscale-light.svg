@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniScale: Tailscale, WireGuard">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#f6f8fa" stroke="#d1d9e0"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAAB7UlEQVR42u3bPU4DMRCG4b0H4iI5ANdAouAg1DTcgiOkokA5B1WaUCEquiAZLMFoJ/4br73e19IUFLuZPNKwP/4yTSwWa+vr6np3nitkgMqDeT6eZ2vzcEBFAkmQ2/3HbGlwQG0dSgJ5iN3DwZUGpcENCwZUIdDp/dNVaASHBwMqE0oCyYoF8+f5A3XzW0ANCaWNnByd3NEbZgSBMoKSXzQVaJgRBMoYqrSA2gpUbbALQEABteWRA6ox2HAjB1Qh1Mvrlyv5kByC8eWPH27kgMoEenx6c+X/1uAkjHb8cC/ugMqE8nV3v3elbanHHjfMfRRQRkAzl3lXofOsfgSBqg9V5TxArRXKYOSyzru6EQRq4ZEbfgSBUho3uEFM+kKpI9g82ghUJIwWTvWNehjr0dCg/Pl9NQvPApX4Cjc1nHrhRVvRP1vtRWCz8CxQmZsBBuFUk8t2N+FZoAobaB1O7aY/oDKhaoVTS6t5eBaoANTS4VS5DRVbzcOzQBlBWYdTtYdareSjyYLhWaCqQlkFwOTDc2w1CM8ClQVVG6zW7UGzqCNQnUFpW+ihAmptUNZgtcKp3fQHVGJ/2kNobDi1dsy5m/6AMtqu0j546cB8N/0Blb7+XaYjPnjpsEQ3/QFV0tjU7493uukPKNbP+gYt6Rugf5N8kQAAAABJRU5ErkJggg==" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniScale</text>
+<text class="d" x="82" y="129">Tailscale, WireGuard</text>
+</svg>

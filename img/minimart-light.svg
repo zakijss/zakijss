@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniMart: App store">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#f6f8fa" stroke="#d1d9e0"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAABg0lEQVR42u3bsWrCQBzHcd+j9CUcMzq4OLoKBQcfpEMnKXR3r4+gCA7irk/QqR3qVISCWwTpX8jfO85c7kx6fn/wGyThH/LBoLloq0UIIYQQQgghaeXhMcvvoUDFhpIB0/Z91BsMKKBcUN2/AhUFKp+8Xtdr0/B5pS9BoDyhvvo9Y+WtK/ne7Y2dL7anNn1e6UsQKKCAAgoooIACCiiggAIKKKCAAgqoIFA2ML2EulwdCpXIgaUX+zVsngEIqKhQ+oDS8dtHof9lP8MDUD8goCpC6QNLh6OZV23zYs2V7cGAgAoMJQeefuZerWuu99cAoCJB6RN5mv14VZ9Y2bnZ89pYGxhQqUPJidmgbBDSwebFWKCAMkP9vneMle1AAQUUUCGhBAYooKpBCcj5R7Tq41/Pl9e2WxT9xTKZWxigSl56en8blGtBzlWPZRagklg9cEGFLlBAAQUUUEABBVRdUPpBo77VcC3d6trmxi5QdUGl+rf+YI/SgaqebmKNFqAIIbfIEVJgtcS3BoTJAAAAAElFTkSuQmCC" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniMart</text>
+<text class="d" x="82" y="129">App store</text>
+</svg>

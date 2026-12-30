@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniPulse: Speed test">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9198a1; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#151b23" stroke="#3d444d"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAAB40lEQVR42u3cPUoDURSG4exD7EV3YGlhoZBCWysLawsLV2CVxlUIrsDKws5KyALsLLQURLsRBgecg8e5f+feOzPvga+KDMkD3zFMcrNYMAzDMAzDlJuNzd0mZYCaG5R8YfcPX0kzGTigHIHkC1tdP7c5PbuLSncdDQ6osUNpFdNgtnaWUemur8FVW0mgAivmCvO5PvCKK1x1lQTKE0hWLBYkFlA+r2JgQAVChQL5LnHtOq9v771olfwFtf8ToIpCuQKdPF31EgozFAkkoSRYtgoClWh5S6AuuYBejg97yb7cgUpUudJA3eMSSgMzW+5AGVUuNZAGpf1d9goCZfx2oNTbgCEoswoCZbTEY0Ga9aoXXyDfCgI1VagO5uNmrxcJ5ntdoOYGpQFpYEABlQbq8Xy7DVBAxYGFAgE1dygJFgsE1Fihct9miQUCqjYoecNrbFDaDUigckH5LvXSQBqYR+WAKgKlVbDWmFcOKONPZWSWRxem8f1ybPLKAWX0JVdXqMvmNiquUMWAgDJe7rmrl315A2W83F0rmfrfv3YgIHvlgDI+NJQabuh42x+HhsoCARU+7RPRKqnB+UY73vYPTDVAQFlUMvao7JgqBlSOSib8gYhxVQwoY7iEmewAxTAMw+Sfb2IlLThAmwG4AAAAAElFTkSuQmCC" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniPulse</text>
+<text class="d" x="82" y="129">Speed test</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniFin: Jellyfin films, shows">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#f6f8fa" stroke="#d1d9e0"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAAB/klEQVR42u3boU4EMRAG4HsPgifgSM6cRJwhwYAnOYFGY0jQZ3gDHDzCKQTBnOUBUCBAERIS3BI2jLhJy7admd22+zf5DTn22o+07HY7kwlaPm1re9b8BhKA0gF6PT5sow1WzR8AUJFAPNIB0u9fXN60KRYMUEIwx8Dmf5ECzVkAVSUUH2DqlKkeCFDprR1QKNgYgQCl/O99Y+ChnwNUqVB8UdYKh+j6uVYA1TcUv/D9w3dVUYMDVCAQv/Dy+rmq+OAAZQ3l+6LF2SqLSMHoOtG3H4DqgIoF2tk7yiJaS0PwFASUElQs0Nv750aGAgudssFTEFBCqNSpxqH6BqN+N09LZ3zjBFRpUNZg1H8C+bo9cIaDAap0KCu4UKj1+W4bQNUKpQUGKEDpgvHtEwIjGA6U/e0BoDKB8m3QdT3qAApQ/0MV+1AMqMygqN93L40zWMzHAqV1w0kgp6sPZzgYoAAlg5pdPbYBVK1Q2tssgBoblPVWMAcjGA40+pcLxUP1/SK02IfiaqH4F5b2Sl39+A+glKBSwUo59gOooU/e5XIM2hAIUCZQWodKcwvfGhafCgZUYolHLsempXGUeKQVTAJKqcTVF6uysdiytq7+OWDEBZOAkpS47k9PnAnoiEkE/bOtBQaUsGR26HL7bPoHqMRF3mxRrKh/gEJDQ7NsP6EHYuinTeKmAAAAAElFTkSuQmCC" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniFin</text>
+<text class="d" x="82" y="129">Jellyfin films, shows</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniTop: Task manager">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9198a1; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#151b23" stroke="#3d444d"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAABmUlEQVR42u3bMUoDQRTG8dxD7AU7wSYHSJkieAILT2BlkwvYeANrT5AoWHgCT2CvVbCyU1h8oA8nM7vzxpl9+//gKwJhd/OD2d2XZGczQgghZEgODuefOQUKqN9AV+vbrLoHmzxU6pKRD7pcXWZVg41mqQKVCPT49JFUK6iT07OuqfutDgZUT6Drm5e9Pb/YdC0FFdt/NTCgjIAERlcvQfnAfSvbCe2nOhhQRlByoLUTO74fUIvvAtUUlAZ6fXuv2hAYUN6htg/PXa2hZLtAeYOSAw71bnff1XrJAuUNSg706Hj5Z0NAMdhYgfIOJSAaSF7r9+d+Ray3B5Q3qBAQUECVhdKjx9CM/qoHVOSGMxZGGKAYYYDyPMIANTWo0iNMaMkC5RWq9AgDFFC2I4y7qx5QmSNMqR9AgZrqCAMUUDYjTOhkbgUL1NShUm84Uy8CQAEFFFAlTuZWN6hAMcIw6wHV8t+ngRo7lH4oR5/U/7vNPwsD1ECwWu0BBFQTUCGw0IOGtVsNCKhMsFZbHQio4Vk03mYCFCHEMl+cChUx2gDkCwAAAABJRU5ErkJggg==" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniTop</text>
+<text class="d" x="82" y="129">Task manager</text>
+</svg>

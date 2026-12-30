@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146" role="img" aria-label="MiniBook: Onion OS docs">
+<style>text { text-anchor: middle; } .n { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; } .d { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }</style>
+<rect x=".5" y=".5" width="163" height="145" rx="9.500" fill="#f6f8fa" stroke="#d1d9e0"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABKCAYAAAAc0MJxAAABaUlEQVR42u3bvQ3CMBCGYfZALMIAmYKKgiFo6Kho2IAxQEgULAAT0ENJRQdSRJpTLP/kTC7m/aTriBw/ku8iAqMRIYQQQki5GU+m77ZCBqg0oNll3VqAAZUNqvoWUKagXE2z7/JB/fwIAhUIlCtyQ7FxQbnWAaovKHnj98dTtQ7Ha10uqNDrfVDN57OBAfWnUHI9tccGoAKBTudXXa4FtcoFFXp9LFSzr85HEKhIoPliX5e88eVqp1K+xwPtdSRUMhhQSlByzHaN7+hpxXX0mv1FN3eglKGsNXNfAWUVqrRmDlTfUDRzoGjmTD2mHlOPqUczB4pmDhRTj6nH1GPqATXMZh77whUoK1BWm3nsK3igrB09a83cbI8CKhDKys9+UtcDCiigyoDabG91yR+UDe1rFgnU7Auo3FChYNoloXKtEwAEVBYoX3PXLrmhXOuoAwFV2N/PUksdCKj0VIVVtgBFCCGEEEKIZj58/8DZ9D3Q3wAAAABJRU5ErkJggg==" x="45" y="13" width="74" height="74"/>
+<text class="n" x="82" y="109">MiniBook</text>
+<text class="d" x="82" y="129">Onion OS docs</text>
+</svg>
